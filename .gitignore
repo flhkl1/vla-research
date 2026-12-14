@@ -1,0 +1,13 @@
+data/
+checkpoints/
+outputs/
+wandb/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.pt
+*.pth
+*.safetensors
+*.mp4
+.env
